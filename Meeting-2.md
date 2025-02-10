@@ -33,3 +33,5 @@ And we decided to divide documentation related work in the following way:
 **Risks and Technical Debt**-> Lucas (Author) and Hector (Reviewer)
 
 **Glossary**-> Hector (Author) and Juan (Reviewer)
+
+Finally, we decided to start documentating everything that's possible to documentate for now and to look into the starting project and what it does so far.
