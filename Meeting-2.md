@@ -22,7 +22,7 @@ And we decided to divide documentation related work in the following way:
 
 **Runtime View**-> Pablo (Author), Lucas(Author) and Pelayo(Reviewer)
 
-**Deployment View**-> Pelayo (Author),Lucas (Author) and Pablo (Reviewer)
+**Deployment View**-> Pelayo (Author), Hector(Author) and Pablo (Reviewer)
 
 **Crosscutting Concepts**-> Juan (Author) and Pablo (Reviewer)
 
