@@ -6,10 +6,10 @@
 * Pablo Pérez Álvarez
 
 # Decisions
-Dividimos el trabajo inicial para:
-* Desplegar el proyecto
-* Desplegar la documentación
-* Acabar las partes de la documentación faltantes.
+We divided the initial work to:
+* Deploy the project
+* Deploy the documentation
+* Complete the missing parts of the documentation
 
 # Progress done
-Enviado el correo para la obtención de las claves de las APIs del proyecto.
+The email requesting the project's API keys has been sent.
