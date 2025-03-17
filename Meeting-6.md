@@ -4,7 +4,7 @@
 * Lucas Gisbert López
 * Pablo Pérez Álvarez
 
-# Decisions
+# Decissions
 
 We have decided to change one of the current sprint goals, switching 'The system will allow access to user information through an API that must be documented.' to 'Information about the questions will be automatically generated from Wikidata' and 'The system will allow access to the information of the generated questions through an API.' to 'The Web application should be deployed and accesible through the Web', following our teacher's advice.
 
