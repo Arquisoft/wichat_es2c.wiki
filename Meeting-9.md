@@ -4,7 +4,7 @@
 * Pablo Pérez Álvarez
 
 # Important updates
-Se ha expulsado a Juan tras ver que no trabajaba bien desde la primera semana.
+We fired Juan since he hadn't been working well since the first week. Therefore, in the middle of last week, we had to put aside our assigned issues to work on Juan's, which were higher priority.
 
 
 # Decisions
