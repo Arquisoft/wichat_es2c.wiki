@@ -1,9 +1,9 @@
 # Assistants
-Pelayo García Varela
-Juan Fernández López
-Héctor Hernández Iglesias
-Lucas Gisbert López
-Pablo Pérez Álvarez
+* Pelayo García Varela
+* Juan Fernández López
+* Héctor Hernández Iglesias
+* Lucas Gisbert López
+* Pablo Pérez Álvarez
 
 # Decisions
 We decided on using typescript, each one of us will have to figure out how to translate their javascript knowledge into typescript.
