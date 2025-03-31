@@ -11,30 +11,10 @@ Se ha expulsado a Juan tras ver que no trabajaba bien desde la primera semana.
 
 Personal work for the next week:
 
-- Pelayo - Upgrade userinfo api (add more endpoints), Seguridad
+- Pelayo - Upgrade user info API (add more endpoints), improve security, and fix the game (button colors, redesign the timer, adjust the fade effect to its previous state, adjust timing, fix the bug where time is added in the first two rounds, hide the game background when the modal is open, remove logic from JSX, add the navigation bar).
 
-- Lucas - 
+- Lucas - Improve home and navigation views (change background image, enhance appearance, add a button to view history) and implement the user selection view for viewing their history.
 
-- Pablo - 
+- Pablo - Implement tests.
 
-- Hector - Poner la funcionalidad de cambiar la temática en el modal, boton de ver preguntas
-
-
-
-
-Fixear game (color de botones, rediseño del timer, ajustar el fade a como estaba, ajustar tiempo, arreglar bug de q se suma tiempo en las dos primeras, 
-Esconder el fondo del game cuando esta el modal, quitar logica del jsx, poner el nav)
-
-Tests
-
-Improve home and nav views (changing background image, make it look better, poner boton para ver los historiales)
-Vista para seleccionar usuario para ver su historial
-
-Pa las proximas
-
-Hacer la app bonita (xd)
-Tests de carga
-Documentación
-Github actions
-Logo
-Cambiar fuentes en toda la aplicación
+- Héctor - Add the functionality to change the wikidata theme in the modal, implement the functionality of the "view questions" button in history and implement tests.
