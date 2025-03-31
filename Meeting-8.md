@@ -1,9 +1,9 @@
 # Assistants
+* Pelayo García Varela (online)
+* Juan Fernández López
 * Héctor Hernández Iglesias
 * Lucas Gisbert López
 * Pablo Pérez Álvarez
-* Juan Fernández López
-* Pelayo García Varela
 
 # Decisions
 
