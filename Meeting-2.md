@@ -1,9 +1,9 @@
 # Assistants
-Pelayo García Varela 
-Juan Fernández López 
-Héctor Hernández Iglesias 
-Lucas Gisbert López 
-Pablo Pérez Álvarez
+* Pelayo García Varela 
+* Juan Fernández López 
+* Héctor Hernández Iglesias 
+* Lucas Gisbert López 
+* Pablo Pérez Álvarez
 
 # Decisions
 We created twelve issues and branches, one for every arc42 section.
